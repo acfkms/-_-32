@@ -1,0 +1,7 @@
+--НЕПРАВИЛЬНИЙ ІМПОРТ зла емоція
+--.mode csv
+--.import --skip 1 v8_raw_rows.csv dishes_staging
+--правильний імпорт
+.mode csv
+.separator ";"
+.import --skip 1 v8_raw_rows.csv dishes_staging

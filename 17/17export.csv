@@ -1,0 +1,7 @@
+.headers on
+.mode csv
+.output dishes_export.csv
+SELECT id, name, category, price, restaurant
+FROM dishes01
+WHERE id > (SELECT old_max_id FROM import_info);
+.output stdout
